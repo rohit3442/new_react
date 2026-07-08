@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ HTML Example</title> 
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+    body{
+        background-color: rgb(4, 45, 65);
+        color:white;
+        font-family: 'Times New Roman', Times, serif, sans-serif;
+
+    }
+    nav
+    {display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+    background-color: rgb(4, 31, 49);
+    }
+
+    nav ul{
+        display: flex;
+        justify-content:center ;
+
+    }
+    nav ul li{ 
+        list-style: none;
+        margin: 0 23px; 
+        font-size: 1rem 
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: white;
+    }
+    nav ul li a:hover{
+        color: rgb(58, 119, 231);
+        font-size: 1.2rem;
+    }
+    .left{
+        font-size:2rem;
+
+    }
+    .firstsection{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 120px 0;
+
+    }
+    .firstsection > div{
+        width: 30%;
+    }
+    .leftsection{
+        margin:30px 0;
+       
+        font-size: 3rem;
+    }
+    button{
+        padding: 12px;
+    background-color: rgb(14, 73, 129);
+    color: white;
+    border: 2px solid white;
+    border-radius: 100px;
+    font-size: 14px;
+    font-family: sans-serif;
+    }
+    .rightsection{
+       background-color: rgb(4,45, 65);
+        width: 34px;
+    }
+    .rightsection img{
+        width: 80%;
+
+    }
+    .purple{color: rgb(19, 65, 150);}
+    #element{
+        color: rgb(46, 126, 216);
+        font-size: 1.5rem;
+    }
+    .gray{
+        color: gray;
+    }
+    
+   
+    .vertical-desc{
+        position: relative;
+    top: 86px;
+    color: gray;
+    width: 150px;
+    font-size: 9px;
+}
+       
+    .secondsection{
+        max-width:80vw;
+        margin: 0 auto;
+        height: 80vh;
+    }
+    .secondsection h1{
+        font-size:1.9rem;
+    }
+    .secondsection .box{
+    background: white;
+    width: 80vw;
+    height: 2px;
+    margin: 56px 0;
+    display: flex;
+    }
+   
+
+   
+    
+    
+
+
+    </style>
+    <script>
+        let a=prompt(hello);
+        alert(a);
+    </script>
+</head>    
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                Rohit's portfolio
+
+            </div>
+            <div class="right">
+                <ul>
+                 <li> <a href="/"> Home</a></li>
+                 <li> <a href="/"> About</a></li>
+                 <li> <a href="/"> Services</a></li>
+                 <li> <a href="/"> Projects</a></li>
+                 <li><a href="/">Contact</a></li>
+
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+                Hi,my name is<span class="purple">
+                    Rohit.
+
+                </span>
+
+                <div>and i am a passionate web developer
+                    <div class="buttons">
+                        <button class="btn1" onclick="Email.docx">Download resume</button>
+                        <button class="btn2">Github</button>
+                    </div>
+                </div>
+                 <span id="element"></span>
+            </div>
+            <div class="rightsection">
+                <img src="web-development-1-1.png">
+            </div>
+
+        </section>
+        <hr style="
+        border: 0;
+        height: 1.2px;
+        margin:40px 84px;
+        background: #81a7df
+        ">
+        <span class="gray" style="margin-left: 99px;"> What i have done so far</span>
+        <section class="secondsection">
+            <h1>Past Experience</h1>
+            <div class="box">
+                <table style="margin: 25px;
+    border-style: solid;
+    border-radius: 10px;
+">
+                    <tr>
+                        <th style="padding: 20px;
+                        border-bottom: solid;">HTML developer
+                        <span>2023</span></th>
+                        <td style="padding: 20px;
+    border-left-style: solid;
+    border-bottom: solid;
+   
+">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore quo ab amet magnam, hic recusandae. Dignissimos voluptas aliquid tempora debitis!</td>
+                        <td style="border-left-style: solid;
+                        padding: 20px;
+                        border-bottom: solid;"><img src="html5-emblem-orange-shield-and-white-text-vector.jpg" alt="" style=" 
+       width: 50px;
+    position: relative; background-color: rgb(101, 155, 216);
+    "></td>
+                    </tr>
+                    <tr>
+                        <th style="padding: 20px;
+                        border-bottom: solid;">java script developer
+                        <span>2023</span></th>
+                        <td style="padding: 20px;
+    border-left-style: solid;
+    border-bottom: solid;
+   
+">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magnam natus eaque aliquam fuga. Eveniet modi ex saepe numquam ab commodi.</td>
+                        <td style="border-left-style: solid;
+                        padding: 20px;
+                        border-bottom: solid;"><img src="681-6810582_javascript-logo-svg-hd-png-download.png" alt="" style="width: 50px;
+    position: relative; background-color: rgb(101,155,216);"></td>
+                    </tr>
+                    <tr>
+                        <th style="padding: 20px;">python developer
+                            <span>2023</span>
+                        </th>
+                        <td style="padding: 20px;
+    border-left-style: solid;
+   
+">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita odio maiores reprehenderit rem eveniet ut aut magnam at suscipit eligendi!</td>
+                        <td style="border-left-style: solid;
+                        padding: 20px;"><img src="Python-Logo-PNG-Clipart.png" alt="" style="width: 50px;
+    position: relative;
+    background-color: rgb(101,155,216);"></td>
+                    </tr>
+                    
+                    
+                </table>
+            </div>
+               
+                 
+        </section>
+        
+       
+
+        
+    </main>
+    <footer style="background-color: rgb(15, 55, 73);
+    padding: 20px;">
+        <div class="flex">
+            <div class="left">
+                <span class="gray">© 2025 Rohit. All rights reserved.</span>
+            </div>
+            <div class="right">
+                <span class="gray">Follow me on social media</span>
+            </div>
+            <div style="text-align: right;">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/github.png" class="image-top"/>
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" class="image-top"/>
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" class="image-top"/>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+ <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Video Editor', 'Trader', 'Prompt Engineer'],
+      typeSpeed: 50,
+    });
+  </script>
+</html>    

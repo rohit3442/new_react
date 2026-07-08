@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- Font Awesome for Home Icon -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+    /* === General Styles === */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* === Logo / Name === */
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0078ff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* === Navigation === */
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #0078ff;
+      text-decoration: underline;
+      font-style: italic;
+    }
+
+    /* === Section Titles === */
+    section {
+      padding: 60px 10%;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #0078ff;
+      margin-bottom: 20px;
+    }
+
+    /* === About Section === */
+    #about {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    #about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #0078ff;
+      margin-bottom: 15px;
+    }
+
+    /* === Skills Section === */
+    #skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .skill {
+      text-align: center;
+      width: 120px;
+    }
+
+    .skill img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    /* === Projects Section === */
+    .project {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      margin: 15px 0;
+    }
+
+    .project h3 {
+      color: #0078ff;
+    }
+
+    /* === Recommendations Section === */
+    .recommendation {
+      background: #eaf2ff;
+      padding: 15px 20px;
+      border-left: 4px solid #0078ff;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+
+    form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    textarea {
+      width: 60%;
+      height: 80px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      resize: none;
+      font-family: inherit;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #0078ff;
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #005fcc;
+    }
+
+    /* === Home Icon === */
+    .home-icon {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #0078ff;
+      color: #fff;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .home-icon:hover {
+      background: #005fcc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      margin-top: 50px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">ROHIT</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Project Details</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recommendations">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- === About Section === -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="https://via.placeholder.com/150" alt="Profile Image" />
+    <h3>Rohit Kumar Sahu</h3>
+    <p>
+      I'm a front-end web developer passionate about creating responsive,
+      accessible, and user-friendly web experiences using HTML, CSS, and
+      JavaScript. I enjoy turning complex problems into simple, elegant
+      solutions.
+    </p>
+  </section>
+
+  <!-- === Skills Section === -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML5" />
+      <p>HTML5</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS3" />
+      <p>CSS3</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript" />
+      <p>JavaScript</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968672.png" alt="React" />
+      <p>React</p>
+    </div>
+  </section>
+
+  <!-- === Projects Section === -->
+  <section id="projects">
+    <h2>Project Details</h2>
+
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>
+        A personal portfolio site showcasing my projects, skills, and experience
+        using HTML, CSS, and JavaScript.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Weather App</h3>
+      <p>
+        A real-time weather application built with OpenWeather API that displays
+        forecasts based on user location.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Task Tracker</h3>
+      <p>
+        A responsive to-do list application using JavaScript and local storage
+        to manage daily tasks efficiently.
+      </p>
+    </div>
+  </section>
+
+  <!-- === Recommendations Section === -->
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+
+    <div class="recommendation">
+      <p>"Rohit's attention to detail and creativity make him a fantastic developer."</p>
+      <h4>- Sarah Lee, UX Designer</h4>
+    </div>
+
+    <div class="recommendation">
+      <p>"Always eager to learn and quick to adapt — a pleasure to collaborate with."</p>
+      <h4>- Mike Thompson, Project Manager</h4>
+    </div>
+
+    <div class="recommendation">
+      <p>"Rohit consistently delivers high-quality code and goes above and beyond."</p>
+      <h4>- Priya Patel, Software Engineer</h4>
+    </div>
+
+    <form id="recForm">
+      <textarea id="newRec" placeholder="Write a recommendation..."></textarea>
+      <button type="submit">Submit Recommendation</button>
+    </form>
+  </section>
+
+  <!-- === Home Icon === -->
+  <a href="#top" class="home-icon" title="Go to top">
+    <i class="fa fa-home"></i>
+  </a>
+
+  <footer>© 2025 John Doe | All Rights Reserved</footer>
+
+  <script>
+    // === Add new recommendation + popup confirmation ===
+    document.getElementById("recForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const text = document.getElementById("newRec").value.trim();
+      if (text === "") {
+        alert("Please write something before submitting.");
+        return;
+      }
+
+      const newDiv = document.createElement("div");
+      newDiv.classList.add("recommendation");
+      newDiv.innerHTML = `<p>"${text}"</p><h4>- Anonymous</h4>`;
+      document
+        .getElementById("recommendations")
+        .insertBefore(newDiv, document.getElementById("recForm"));
+
+      // Show popup confirmation
+      alert("✅ Thank you! Your recommendation has been added.");
+
+      document.getElementById("newRec").value = "";
+    });
+  </script>
+</body>
+</html>
